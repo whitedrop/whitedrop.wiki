@@ -9,6 +9,6 @@ The OGRE SDK is provided with the sources as well as the compiled libs. However,
 
 I used OGRE 1.9
 
-# Running Whitedrop main method
+## 2. Running Whitedrop main method
 
 Just clone this repo. Then run cmake in this directory and generate.
