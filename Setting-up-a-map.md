@@ -18,9 +18,10 @@ After generating the cmake project
 
  - If you're on windows run `mklink /J "path/to/dist" "path/to/build_win32/dist"`
  - If you're *nix run : 
-    $ cd path/to/build/
-    $ ln -s path/to/dist/
-
+```
+$ cd path/to/build/
+$ ln -s path/to/dist/
+```
 ## Creating a map
 
 The map.json can be located anywhere, but **its assets should be stored in `dist/media/`** and a subfolder (`meshes` if it's a mesh...). The `main.cpp` should be edited to read the right map file.
