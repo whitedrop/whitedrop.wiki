@@ -17,7 +17,9 @@ whitedrop
 After generating the cmake project
 
  - If you're on windows run `mklink /J "path/to/dist" "path/to/build_win32/dist"`
- - If you're *nix run ???
+ - If you're *nix run : 
+    $ cd path/to/build/
+    $ ln -s path/to/dist/
 
 ## Creating a map
 
